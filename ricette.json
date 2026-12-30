@@ -1,0 +1,2109 @@
+[
+  {
+    "id": 1,
+    "name": "Carbonara",
+    "category": "Italiane",
+    "minutes": 25,
+    "difficulty": "Facile",
+    "ingredients": [
+      "320 g spaghetti",
+      "150 g guanciale",
+      "4 tuorli",
+      "80 g pecorino romano",
+      "Pepe nero"
+    ],
+    "steps": [
+      "Rosola il guanciale a dadini in padella, senza aggiungere olio.",
+      "Mescola tuorli, pecorino e pepe in una ciotola.",
+      "Cuoci gli spaghetti al dente e conserva poca acqua di cottura.",
+      "Scola la pasta, falla intiepidire un istante e manteca fuori dal fuoco con la crema e poca acqua."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 2,
+    "name": "Lasagne al ragù",
+    "category": "Italiane",
+    "minutes": 90,
+    "difficulty": "Media",
+    "ingredients": [
+      "250 g sfoglie per lasagne",
+      "500 g ragù",
+      "500 ml besciamella",
+      "100 g parmigiano",
+      "Burro q.b."
+    ],
+    "steps": [
+      "Prepara o scalda il ragù e la besciamella.",
+      "Alterna in una teglia sfoglia, ragù, besciamella e parmigiano.",
+      "Ripeti gli strati e termina con besciamella e formaggio.",
+      "Cuoci a 180 °C per circa 35–40 minuti; lascia riposare 10 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 3,
+    "name": "Orecchiette alle cime di rapa",
+    "category": "Italiane",
+    "minutes": 35,
+    "difficulty": "Media",
+    "ingredients": [
+      "320 g orecchiette",
+      "500 g cime di rapa",
+      "1 spicchio d'aglio",
+      "2 filetti di acciuga",
+      "Olio e peperoncino"
+    ],
+    "steps": [
+      "Pulisci e lava le cime di rapa.",
+      "Cuocile in acqua salata; aggiungi le orecchiette nella stessa pentola.",
+      "Scalda olio, aglio, acciughe e peperoncino in una padella.",
+      "Scola pasta e verdura e saltale nel condimento."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 4,
+    "name": "Pasta al forno",
+    "category": "Italiane",
+    "minutes": 55,
+    "difficulty": "Media",
+    "ingredients": [
+      "350 g pasta corta",
+      "400 g passata",
+      "200 g mozzarella",
+      "150 g prosciutto cotto",
+      "Parmigiano q.b."
+    ],
+    "steps": [
+      "Cuoci la pasta molto al dente e condiscila con il sugo.",
+      "Aggiungi mozzarella a dadini e prosciutto.",
+      "Trasferisci in teglia, copri con parmigiano.",
+      "Gratina a 190 °C per 20–25 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 5,
+    "name": "Parmigiana di melanzane",
+    "category": "Italiane",
+    "minutes": 75,
+    "difficulty": "Media",
+    "ingredients": [
+      "2 melanzane",
+      "600 g passata",
+      "250 g mozzarella",
+      "80 g parmigiano",
+      "Basilico e olio"
+    ],
+    "steps": [
+      "Taglia le melanzane a fette e grigliale o friggile; asciugale se fritte.",
+      "Prepara un sugo semplice con passata e basilico.",
+      "Alterna melanzane, sugo, mozzarella e parmigiano in una teglia.",
+      "Cuoci a 180 °C per 30–35 minuti e fai riposare."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 6,
+    "name": "Pasta alla norma",
+    "category": "Italiane",
+    "minutes": 35,
+    "difficulty": "Facile",
+    "ingredients": [
+      "320 g pasta",
+      "1 melanzana",
+      "400 g passata",
+      "Ricotta salata",
+      "Basilico e olio"
+    ],
+    "steps": [
+      "Taglia la melanzana a cubetti e rosolala in padella.",
+      "Cuoci la passata con basilico per 15 minuti.",
+      "Cuoci la pasta e condiscila con il sugo e la melanzana.",
+      "Completa con ricotta salata grattugiata."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 7,
+    "name": "Risotto ai funghi",
+    "category": "Italiane",
+    "minutes": 35,
+    "difficulty": "Media",
+    "ingredients": [
+      "320 g riso",
+      "250 g funghi",
+      "1 l brodo caldo",
+      "Mezza cipolla",
+      "Parmigiano e burro"
+    ],
+    "steps": [
+      "Rosola la cipolla tritata con poco olio e aggiungi i funghi.",
+      "Unisci il riso e tostalo per un minuto.",
+      "Aggiungi il brodo caldo poco alla volta, mescolando.",
+      "A cottura ultimata manteca con burro e parmigiano."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 8,
+    "name": "Gnocchi al pomodoro",
+    "category": "Italiane",
+    "minutes": 25,
+    "difficulty": "Facile",
+    "ingredients": [
+      "500 g gnocchi",
+      "400 g passata",
+      "1 spicchio d'aglio",
+      "Parmigiano",
+      "Basilico"
+    ],
+    "steps": [
+      "Rosola l'aglio e aggiungi la passata.",
+      "Cuoci il sugo per 15 minuti e profuma con basilico.",
+      "Lessa gli gnocchi finché salgono a galla.",
+      "Scolali, condiscili e servi con parmigiano."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 9,
+    "name": "Amatriciana",
+    "category": "Italiane",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "320 g bucatini",
+      "150 g guanciale",
+      "400 g pomodori pelati",
+      "Pecorino",
+      "Peperoncino"
+    ],
+    "steps": [
+      "Rosola il guanciale a listarelle e tienilo da parte.",
+      "Cuoci i pomodori nel grasso del guanciale con peperoncino.",
+      "Lessa i bucatini al dente.",
+      "Salta la pasta nel sugo e completa con guanciale e pecorino."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 10,
+    "name": "Cacio e pepe",
+    "category": "Italiane",
+    "minutes": 20,
+    "difficulty": "Media",
+    "ingredients": [
+      "320 g tonnarelli",
+      "160 g pecorino romano",
+      "Pepe nero",
+      "Acqua di cottura"
+    ],
+    "steps": [
+      "Tosta il pepe in una padella e aggiungi un mestolino d'acqua.",
+      "Cuoci la pasta e conserva abbondante acqua amidacea.",
+      "Mescola pecorino con poca acqua tiepida fino a ottenere una crema.",
+      "Manteca la pasta fuori dal fuoco con crema e pepe."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 11,
+    "name": "Polpette al sugo",
+    "category": "Italiane",
+    "minutes": 50,
+    "difficulty": "Media",
+    "ingredients": [
+      "400 g macinato",
+      "1 uovo",
+      "50 g pangrattato",
+      "400 g passata",
+      "Parmigiano e prezzemolo"
+    ],
+    "steps": [
+      "Mescola carne, uovo, pangrattato, parmigiano e prezzemolo.",
+      "Forma polpette della stessa dimensione.",
+      "Rosola leggermente le polpette e aggiungi la passata.",
+      "Cuoci coperto per 25–30 minuti, verificando la cottura interna."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 12,
+    "name": "Pollo al forno",
+    "category": "Italiane",
+    "minutes": 65,
+    "difficulty": "Facile",
+    "ingredients": [
+      "800 g pollo a pezzi",
+      "600 g patate",
+      "Rosmarino",
+      "Olio, sale e pepe"
+    ],
+    "steps": [
+      "Scalda il forno a 200 °C.",
+      "Condisci pollo e patate a pezzi con olio, sale, pepe e rosmarino.",
+      "Disponi in teglia senza sovrapporre troppo.",
+      "Cuoci 45–55 minuti, girando a metà e verificando che il pollo sia ben cotto."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 13,
+    "name": "Parmigiana di patate",
+    "category": "Italiane",
+    "minutes": 60,
+    "difficulty": "Facile",
+    "ingredients": [
+      "800 g patate",
+      "200 g prosciutto cotto",
+      "250 g mozzarella",
+      "Besciamella",
+      "Parmigiano"
+    ],
+    "steps": [
+      "Affetta sottilmente le patate e sbollentale per 5 minuti.",
+      "Imburra una teglia e alterna patate, prosciutto, mozzarella e besciamella.",
+      "Completa con parmigiano.",
+      "Cuoci a 180 °C per 35–40 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 14,
+    "name": "Frittata di verdure",
+    "category": "Italiane",
+    "minutes": 25,
+    "difficulty": "Facile",
+    "ingredients": [
+      "6 uova",
+      "1 zucchina",
+      "1 peperone piccolo",
+      "30 g parmigiano",
+      "Olio e sale"
+    ],
+    "steps": [
+      "Taglia le verdure a dadini e saltale finché morbide.",
+      "Sbatti uova, parmigiano e sale.",
+      "Versa le uova sulle verdure in padella.",
+      "Cuoci a fuoco basso, coprendo; gira con un piatto se necessario."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 15,
+    "name": "Melanzane ripiene",
+    "category": "Italiane",
+    "minutes": 60,
+    "difficulty": "Media",
+    "ingredients": [
+      "2 melanzane",
+      "150 g mollica",
+      "1 uovo",
+      "200 g pomodorini",
+      "Pecorino e prezzemolo"
+    ],
+    "steps": [
+      "Taglia le melanzane a metà e svuotale parzialmente.",
+      "Cuoci la polpa tritata con i pomodorini.",
+      "Mescola polpa, mollica, uovo, pecorino e prezzemolo.",
+      "Riempi le barchette e cuoci a 190 °C per 30–35 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 16,
+    "name": "Peperonata",
+    "category": "Italiane",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "3 peperoni",
+      "1 cipolla",
+      "400 g pomodori",
+      "Olio",
+      "Sale e basilico"
+    ],
+    "steps": [
+      "Lava i peperoni, elimina semi e filamenti e tagliali a strisce.",
+      "Stufa la cipolla con olio in una casseruola.",
+      "Aggiungi peperoni e pomodori a pezzi.",
+      "Cuoci coperto per circa 25 minuti, poi regola di sale e basilico."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 17,
+    "name": "Focaccia barese",
+    "category": "Italiane",
+    "minutes": 150,
+    "difficulty": "Media",
+    "ingredients": [
+      "500 g farina",
+      "350 ml acqua circa",
+      "10 g lievito fresco",
+      "10 g sale",
+      "Pomodorini, olive e olio"
+    ],
+    "steps": [
+      "Sciogli il lievito nell'acqua e incorpora la farina; aggiungi sale.",
+      "Impasta fino a ottenere un composto morbido e fai lievitare fino al raddoppio.",
+      "Stendi in teglia ben oliata, affonda pomodorini e olive e fai riposare.",
+      "Condisci con olio e sale e cuoci a 220 °C per 20–25 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 18,
+    "name": "Bruschette al pomodoro",
+    "category": "Italiane",
+    "minutes": 15,
+    "difficulty": "Facile",
+    "ingredients": [
+      "4 fette di pane",
+      "250 g pomodorini",
+      "1 spicchio d'aglio",
+      "Basilico",
+      "Olio e sale"
+    ],
+    "steps": [
+      "Taglia i pomodorini e condiscili con olio, sale e basilico.",
+      "Tosta le fette di pane.",
+      "Strofina il pane caldo con lo spicchio d'aglio.",
+      "Distribuisci i pomodori e servi subito."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 19,
+    "name": "Minestrone di verdure",
+    "category": "Italiane",
+    "minutes": 50,
+    "difficulty": "Facile",
+    "ingredients": [
+      "1,2 kg verdure miste",
+      "100 g fagioli cotti",
+      "1 patata",
+      "1,2 l acqua o brodo",
+      "Olio e sale"
+    ],
+    "steps": [
+      "Lava e taglia le verdure a pezzi regolari.",
+      "Metti in pentola con acqua o brodo e porta a bollore.",
+      "Cuoci a fuoco medio per 30–40 minuti, aggiungendo i fagioli verso la fine.",
+      "Regola di sale e servi con olio e, se vuoi, crostini."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 20,
+    "name": "Pasta e ceci",
+    "category": "Italiane",
+    "minutes": 45,
+    "difficulty": "Facile",
+    "ingredients": [
+      "250 g pasta corta",
+      "400 g ceci cotti",
+      "1 rametto rosmarino",
+      "1 spicchio d'aglio",
+      "Brodo e olio"
+    ],
+    "steps": [
+      "Rosola aglio e rosmarino con olio.",
+      "Aggiungi i ceci e copri con brodo; schiacciane una parte.",
+      "Unisci la pasta e cuoci aggiungendo brodo quando serve.",
+      "Elimina aglio e rosmarino e servi con olio."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 21,
+    "name": "Paella semplice",
+    "category": "Internazionali",
+    "minutes": 55,
+    "difficulty": "Facile",
+    "ingredients": [
+      "300 g riso",
+      "200 g pollo",
+      "150 g gamberi",
+      "100 g piselli",
+      "Zafferano e brodo"
+    ],
+    "steps": [
+      "Rosola il pollo a bocconcini in una padella larga.",
+      "Aggiungi riso, piselli e zafferano.",
+      "Versa brodo caldo e cuoci senza mescolare troppo.",
+      "Aggiungi i gamberi verso fine cottura e servi quando il riso è asciutto."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 22,
+    "name": "Riso alla cantonese",
+    "category": "Internazionali",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "300 g riso cotto freddo",
+      "2 uova",
+      "100 g piselli",
+      "100 g prosciutto cotto",
+      "Salsa di soia"
+    ],
+    "steps": [
+      "Prepara le uova strapazzate e tienile da parte.",
+      "Salta piselli e prosciutto a dadini.",
+      "Aggiungi il riso freddo e salta a fiamma vivace.",
+      "Unisci uova e poca salsa di soia."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 23,
+    "name": "Pollo al curry",
+    "category": "Internazionali",
+    "minutes": 35,
+    "difficulty": "Facile",
+    "ingredients": [
+      "500 g petto di pollo",
+      "1 cipolla",
+      "2 cucchiaini curry",
+      "200 ml latte di cocco",
+      "Olio e sale"
+    ],
+    "steps": [
+      "Taglia il pollo a bocconcini e trita la cipolla.",
+      "Rosola la cipolla, aggiungi il pollo e sigilla i pezzi.",
+      "Unisci curry e latte di cocco.",
+      "Cuoci dolcemente 15–20 minuti, finché il pollo è ben cotto."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 24,
+    "name": "Tacos di pollo",
+    "category": "Internazionali",
+    "minutes": 25,
+    "difficulty": "Facile",
+    "ingredients": [
+      "8 tortillas piccole",
+      "350 g pollo",
+      "1 peperone",
+      "1 cipolla",
+      "Paprika e yogurt"
+    ],
+    "steps": [
+      "Taglia pollo e verdure a striscioline.",
+      "Rosola cipolla e peperone, poi aggiungi il pollo e paprika.",
+      "Cuoci finché il pollo è ben cotto.",
+      "Riempi le tortillas e completa con yogurt."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 25,
+    "name": "Burrito di fagioli",
+    "category": "Internazionali",
+    "minutes": 25,
+    "difficulty": "Facile",
+    "ingredients": [
+      "4 tortillas grandi",
+      "300 g fagioli cotti",
+      "150 g riso cotto",
+      "Mais",
+      "Pomodoro e formaggio"
+    ],
+    "steps": [
+      "Schiaccia grossolanamente metà dei fagioli.",
+      "Scalda fagioli, mais e pomodoro in padella.",
+      "Distribuisci riso, ripieno e formaggio sulle tortillas.",
+      "Ripiega i lati e arrotola; tosta brevemente in padella."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 26,
+    "name": "Hamburger fatto in casa",
+    "category": "Internazionali",
+    "minutes": 25,
+    "difficulty": "Facile",
+    "ingredients": [
+      "400 g macinato di manzo",
+      "4 panini",
+      "4 fette formaggio",
+      "Insalata e pomodoro",
+      "Sale e pepe"
+    ],
+    "steps": [
+      "Dividi la carne in quattro porzioni e forma hamburger.",
+      "Condisci e cuoci in padella o piastra fino alla cottura desiderata e sicura.",
+      "Aggiungi il formaggio negli ultimi istanti.",
+      "Farcisci i panini con insalata, pomodoro e hamburger."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 27,
+    "name": "Sushi bowl",
+    "category": "Internazionali",
+    "minutes": 35,
+    "difficulty": "Facile",
+    "ingredients": [
+      "250 g riso per sushi",
+      "1 avocado",
+      "1 cetriolo",
+      "150 g salmone cotto",
+      "Salsa di soia"
+    ],
+    "steps": [
+      "Lava il riso e cuocilo secondo le istruzioni della confezione.",
+      "Condisci il riso come indicato per sushi e lascialo intiepidire.",
+      "Taglia avocado, cetriolo e salmone cotto.",
+      "Disponi tutto in ciotole e accompagna con salsa di soia."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 28,
+    "name": "Spaghetti alla bolognese",
+    "category": "Internazionali",
+    "minutes": 55,
+    "difficulty": "Facile",
+    "ingredients": [
+      "320 g spaghetti",
+      "300 g macinato",
+      "1 carota",
+      "1 costa sedano",
+      "400 g passata"
+    ],
+    "steps": [
+      "Trita carota e sedano e falli appassire con olio.",
+      "Aggiungi la carne e rosolala bene.",
+      "Unisci passata e poca acqua; cuoci a fuoco basso per 35 minuti.",
+      "Lessa gli spaghetti e condiscili con il ragù."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 29,
+    "name": "Fish and chips al forno",
+    "category": "Internazionali",
+    "minutes": 45,
+    "difficulty": "Facile",
+    "ingredients": [
+      "500 g filetti di pesce",
+      "600 g patate",
+      "Pangrattato",
+      "Limone",
+      "Olio e sale"
+    ],
+    "steps": [
+      "Taglia le patate a bastoncini e condiscile con olio e sale.",
+      "Cuoci le patate a 210 °C per circa 30–35 minuti.",
+      "Passa il pesce nel pangrattato e condiscilo leggermente.",
+      "Aggiungi il pesce in teglia negli ultimi 12–15 minuti, verificando la cottura."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 30,
+    "name": "Pollo teriyaki",
+    "category": "Internazionali",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "500 g pollo",
+      "3 cucchiai salsa di soia",
+      "1 cucchiaio miele",
+      "1 cucchiaio aceto di riso",
+      "Riso per servire"
+    ],
+    "steps": [
+      "Taglia il pollo a bocconcini e rosolalo in padella.",
+      "Mescola soia, miele e aceto.",
+      "Versa la salsa sul pollo e cuoci finché si addensa e il pollo è cotto.",
+      "Servi con riso e semi di sesamo facoltativi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 31,
+    "name": "Hummus di ceci",
+    "category": "Internazionali",
+    "minutes": 10,
+    "difficulty": "Facile",
+    "ingredients": [
+      "400 g ceci cotti",
+      "2 cucchiai tahina",
+      "Succo di mezzo limone",
+      "1 spicchio d'aglio",
+      "Olio e cumino"
+    ],
+    "steps": [
+      "Sciacqua e scola i ceci.",
+      "Frulla ceci, tahina, limone, aglio e cumino.",
+      "Aggiungi acqua fredda poco alla volta fino alla consistenza desiderata.",
+      "Servi con olio e paprika, se gradita."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 32,
+    "name": "Falafel al forno",
+    "category": "Internazionali",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "400 g ceci cotti ben scolati",
+      "Mezza cipolla",
+      "Prezzemolo",
+      "Cumino",
+      "2 cucchiai pangrattato"
+    ],
+    "steps": [
+      "Frulla grossolanamente ceci, cipolla, prezzemolo e spezie.",
+      "Aggiungi pangrattato quanto basta per compattare.",
+      "Forma polpettine e disponile su teglia oliata.",
+      "Cuoci a 200 °C per 20–25 minuti, girandole a metà."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 33,
+    "name": "Crêpes salate",
+    "category": "Internazionali",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "2 uova",
+      "250 ml latte",
+      "125 g farina",
+      "Burro per la padella",
+      "Ripieno a scelta"
+    ],
+    "steps": [
+      "Sbatti uova e latte, poi incorpora la farina senza grumi.",
+      "Lascia riposare la pastella per 15 minuti.",
+      "Cuoci mestolini sottili in padella leggermente imburrata.",
+      "Farcisci e ripiega; scalda ancora un minuto."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 34,
+    "name": "Quiche alle verdure",
+    "category": "Internazionali",
+    "minutes": 55,
+    "difficulty": "Facile",
+    "ingredients": [
+      "1 rotolo pasta brisée",
+      "3 uova",
+      "150 ml panna",
+      "300 g verdure cotte",
+      "80 g formaggio"
+    ],
+    "steps": [
+      "Sistema la brisée in una tortiera e bucherella il fondo.",
+      "Distribuisci le verdure e il formaggio.",
+      "Sbatti uova e panna e versa nella base.",
+      "Cuoci a 180 °C per 35–40 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 35,
+    "name": "Chili con carne",
+    "category": "Internazionali",
+    "minutes": 50,
+    "difficulty": "Facile",
+    "ingredients": [
+      "400 g macinato",
+      "300 g fagioli rossi cotti",
+      "400 g pomodori",
+      "1 cipolla",
+      "Paprika e cumino"
+    ],
+    "steps": [
+      "Rosola la cipolla tritata e aggiungi il macinato.",
+      "Spezia con paprika e cumino e cuoci finché cambia colore.",
+      "Aggiungi pomodori e cuoci 25 minuti.",
+      "Unisci i fagioli e cuoci altri 10 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 36,
+    "name": "Cous cous marocchino",
+    "category": "Internazionali",
+    "minutes": 35,
+    "difficulty": "Facile",
+    "ingredients": [
+      "250 g cous cous",
+      "1 zucchina",
+      "1 carota",
+      "200 g ceci cotti",
+      "Brodo e spezie"
+    ],
+    "steps": [
+      "Taglia le verdure a dadini e cuocile con olio e spezie.",
+      "Aggiungi ceci e un mestolo di brodo.",
+      "Reidrata il cous cous con brodo caldo seguendo la confezione.",
+      "Sgrana il cous cous e servi con verdure e ceci."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 37,
+    "name": "Noodles alle verdure",
+    "category": "Internazionali",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "250 g noodles",
+      "1 carota",
+      "1 zucchina",
+      "1 peperone",
+      "Salsa di soia"
+    ],
+    "steps": [
+      "Cuoci i noodles secondo la confezione e scolali.",
+      "Taglia le verdure a striscioline.",
+      "Saltale in wok o padella a fiamma vivace.",
+      "Aggiungi noodles e salsa di soia e salta ancora un minuto."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 38,
+    "name": "Pita greca con pollo",
+    "category": "Internazionali",
+    "minutes": 25,
+    "difficulty": "Facile",
+    "ingredients": [
+      "4 pita",
+      "350 g pollo",
+      "1 pomodoro",
+      "Cetriolo",
+      "Yogurt e limone"
+    ],
+    "steps": [
+      "Condisci il pollo con limone, olio e origano.",
+      "Cuoci il pollo in padella e taglialo a strisce.",
+      "Mescola yogurt e cetriolo grattugiato per una salsa semplice.",
+      "Farcisci le pita con pollo, pomodoro e salsa."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 39,
+    "name": "Insalata greca",
+    "category": "Internazionali",
+    "minutes": 15,
+    "difficulty": "Facile",
+    "ingredients": [
+      "3 pomodori",
+      "1 cetriolo",
+      "Mezza cipolla rossa",
+      "150 g feta",
+      "Olive e origano"
+    ],
+    "steps": [
+      "Lava e taglia pomodori e cetriolo.",
+      "Affetta finemente la cipolla.",
+      "Aggiungi feta a cubetti e olive.",
+      "Condisci con olio, origano e poco sale."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 40,
+    "name": "Pancake americani",
+    "category": "Internazionali",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "200 g farina",
+      "1 uovo",
+      "250 ml latte",
+      "30 g zucchero",
+      "8 g lievito"
+    ],
+    "steps": [
+      "Mescola farina, zucchero e lievito.",
+      "Aggiungi uovo e latte e amalgama senza lavorare troppo.",
+      "Versa piccoli mestoli in padella antiaderente.",
+      "Gira quando compaiono bollicine e cuoci l'altro lato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 41,
+    "name": "Tiramisù",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "300 g savoiardi",
+      "500 g mascarpone",
+      "4 uova pastorizzate",
+      "100 g zucchero",
+      "300 ml caffè freddo",
+      "Cacao amaro"
+    ],
+    "steps": [
+      "Prepara il caffè e lascialo raffreddare.",
+      "Monta tuorli e zucchero, incorpora mascarpone e poi gli albumi montati, oppure usa una crema con uova pastorizzate pronta.",
+      "Inzuppa rapidamente i savoiardi nel caffè e alternali alla crema.",
+      "Spolvera con cacao e conserva in frigorifero almeno 4 ore."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 42,
+    "name": "Torta di mele",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "3 mele",
+      "250 g farina",
+      "2 uova",
+      "150 g zucchero",
+      "100 ml latte",
+      "80 ml olio",
+      "1 bustina lievito"
+    ],
+    "steps": [
+      "Sbatti uova e zucchero.",
+      "Incorpora latte, olio, farina e lievito.",
+      "Aggiungi metà delle mele a cubetti e versa in tortiera.",
+      "Decora con le mele rimaste e cuoci a 180 °C per 40–45 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 43,
+    "name": "Crostata alla marmellata",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "300 g farina",
+      "150 g burro",
+      "120 g zucchero",
+      "1 uovo",
+      "300 g marmellata"
+    ],
+    "steps": [
+      "Lavora farina e burro freddo a pezzetti.",
+      "Aggiungi zucchero e uovo, forma un panetto e riposa in frigo 30 minuti.",
+      "Stendi la frolla in tortiera e farcisci con marmellata.",
+      "Decora con strisce e cuoci a 180 °C per 30–35 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 44,
+    "name": "Cheesecake fredda",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "200 g biscotti",
+      "100 g burro",
+      "400 g formaggio spalmabile",
+      "200 ml panna",
+      "100 g zucchero",
+      "8 g gelatina"
+    ],
+    "steps": [
+      "Trita i biscotti e mescolali con burro fuso; compatta sul fondo.",
+      "Ammolla e sciogli la gelatina seguendo la confezione.",
+      "Monta la panna e incorpora formaggio, zucchero e gelatina.",
+      "Versa sulla base e lascia rassodare in frigo almeno 5 ore."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 45,
+    "name": "Brownies al cioccolato",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "200 g cioccolato fondente",
+      "150 g burro",
+      "150 g zucchero",
+      "2 uova",
+      "100 g farina"
+    ],
+    "steps": [
+      "Sciogli cioccolato e burro e fai intiepidire.",
+      "Incorpora zucchero e uova.",
+      "Aggiungi farina e mescola brevemente.",
+      "Versa in teglia e cuoci a 180 °C per 20–25 minuti; il centro deve restare umido."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 46,
+    "name": "Muffin al cioccolato",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "250 g farina",
+      "120 g zucchero",
+      "2 uova",
+      "180 ml latte",
+      "80 ml olio",
+      "100 g gocce cioccolato",
+      "1 bustina lievito"
+    ],
+    "steps": [
+      "Mescola gli ingredienti secchi in una ciotola.",
+      "In un'altra mescola uova, latte e olio.",
+      "Unisci i due composti senza lavorare troppo e aggiungi le gocce.",
+      "Riempi i pirottini per due terzi e cuoci a 180 °C per 20–22 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 47,
+    "name": "Panna cotta",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "500 ml panna",
+      "100 g zucchero",
+      "8 g gelatina",
+      "Vaniglia",
+      "Frutta o salsa a scelta"
+    ],
+    "steps": [
+      "Ammolla la gelatina in acqua fredda.",
+      "Scalda panna, zucchero e vaniglia senza far bollire.",
+      "Spegni, incorpora la gelatina strizzata e mescola.",
+      "Versa negli stampi e raffredda in frigo almeno 4 ore."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 48,
+    "name": "Salame al cioccolato",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "200 g biscotti secchi",
+      "100 g burro",
+      "100 g cioccolato fondente",
+      "80 g zucchero",
+      "1 uovo pastorizzato"
+    ],
+    "steps": [
+      "Sbriciola grossolanamente i biscotti.",
+      "Sciogli il cioccolato con il burro e lascia intiepidire.",
+      "Incorpora zucchero e uovo pastorizzato, poi i biscotti.",
+      "Forma un cilindro nella carta forno e raffredda in frigo almeno 3 ore."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 49,
+    "name": "Ciambellone",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "300 g farina",
+      "3 uova",
+      "180 g zucchero",
+      "120 ml olio",
+      "150 ml latte",
+      "1 bustina lievito"
+    ],
+    "steps": [
+      "Monta uova e zucchero.",
+      "Aggiungi olio e latte.",
+      "Incorpora farina e lievito setacciati.",
+      "Versa nello stampo imburrato e cuoci a 180 °C per 40–45 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 50,
+    "name": "Biscotti al burro",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "300 g farina",
+      "150 g burro",
+      "120 g zucchero",
+      "1 uovo",
+      "Vaniglia"
+    ],
+    "steps": [
+      "Lavora burro morbido e zucchero.",
+      "Aggiungi uovo e vaniglia, poi farina.",
+      "Forma un panetto e riposa in frigo 30 minuti.",
+      "Stendi, ritaglia e cuoci a 180 °C per 10–12 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 51,
+    "name": "Torta paradiso",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "200 g burro",
+      "200 g zucchero a velo",
+      "4 uova",
+      "200 g farina",
+      "50 g fecola",
+      "Lievito"
+    ],
+    "steps": [
+      "Monta burro morbido e zucchero a velo.",
+      "Aggiungi le uova una alla volta.",
+      "Incorpora farina, fecola e lievito setacciati.",
+      "Cuoci a 170 °C per 40 minuti e fai raffreddare."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 52,
+    "name": "Crema pasticcera",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "500 ml latte",
+      "4 tuorli",
+      "120 g zucchero",
+      "40 g amido di mais",
+      "Scorza di limone"
+    ],
+    "steps": [
+      "Scalda il latte con la scorza di limone.",
+      "Mescola tuorli, zucchero e amido.",
+      "Versa il latte caldo a filo, mescolando.",
+      "Rimetti sul fuoco e cuoci mescolando finché si addensa; raffredda coperta a contatto."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 53,
+    "name": "Profiteroles",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "20 bignè",
+      "500 ml crema pasticcera",
+      "200 g cioccolato",
+      "200 ml panna"
+    ],
+    "steps": [
+      "Farcisci i bignè freddi con crema pasticcera.",
+      "Scalda la panna e versala sul cioccolato tritato.",
+      "Mescola fino a ottenere una glassa liscia e lascia intiepidire.",
+      "Immergi o ricopri i bignè e disponili a piramide."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 54,
+    "name": "Bignè",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "125 ml acqua",
+      "60 g burro",
+      "75 g farina",
+      "2 uova circa",
+      "Crema pasticcera"
+    ],
+    "steps": [
+      "Porta a bollore acqua e burro.",
+      "Togli dal fuoco, aggiungi la farina e mescola energicamente.",
+      "Rimetti sul fuoco un minuto; fai intiepidire e incorpora le uova una alla volta.",
+      "Forma mucchietti e cuoci a 200 °C per 10 minuti, poi 180 °C per 15–20; farcisci da freddi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 55,
+    "name": "Cannoli siciliani",
+    "category": "Dolci",
+    "minutes": 60,
+    "difficulty": "Media",
+    "ingredients": [
+      "8 scorze per cannoli",
+      "500 g ricotta ben scolata",
+      "150 g zucchero",
+      "Gocce di cioccolato",
+      "Scorza d'arancia"
+    ],
+    "steps": [
+      "Setaccia la ricotta e lavorala con lo zucchero.",
+      "Aggiungi gocce di cioccolato e scorza d'arancia.",
+      "Conserva la crema in frigorifero.",
+      "Farcisci le scorze poco prima di servire per mantenerle croccanti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 56,
+    "name": "Pasticciotto leccese",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "300 g farina",
+      "150 g strutto o burro",
+      "120 g zucchero",
+      "1 uovo",
+      "Crema pasticcera"
+    ],
+    "steps": [
+      "Prepara la frolla lavorando farina, grasso, zucchero e uovo; riposa al fresco.",
+      "Rivesti gli stampini con la frolla.",
+      "Farcisci con crema pasticcera fredda e chiudi con un disco di pasta.",
+      "Spennella con uovo e cuoci a ке180 °C per 20–25 minuti, fino a doratura."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 57,
+    "name": "Zeppole al forno",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "250 ml acqua",
+      "80 g burro",
+      "150 g farina",
+      "4 uova",
+      "Crema pasticcera",
+      "Amarene"
+    ],
+    "steps": [
+      "Porta a bollore acqua e burro, poi aggiungi la farina tutta insieme.",
+      "Mescola sul fuoco finché l'impasto si stacca dalle pareti; fai intiepidire.",
+      "Incorpora le uova una alla volta e forma ciambelle con sac à poche.",
+      "Cuoci a 200 °C per 10 minuti e poi 180 °C per 20 minuti; raffredda e farcisci."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 58,
+    "name": "Crostata alla crema",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "1 base di pasta frolla",
+      "500 ml crema pasticcera",
+      "Frutta fresca facoltativa"
+    ],
+    "steps": [
+      "Prepara e cuoci la base di frolla in bianco a 180 °C per 20–25 minuti.",
+      "Lascia raffreddare completamente la base.",
+      "Farcisci con crema pasticcera fredda.",
+      "Decora con frutta fresca e conserva in frigorifero."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 59,
+    "name": "Torta al limone",
+    "category": "Dolci",
+    "minutes": 40,
+    "difficulty": "Facile",
+    "ingredients": [
+      "250 g farina",
+      "150 g zucchero",
+      "2 uova",
+      "100 ml olio",
+      "100 ml latte",
+      "Succo e scorza di 2 limoni",
+      "1 bustina lievito"
+    ],
+    "steps": [
+      "Sbatti uova e zucchero.",
+      "Aggiungi olio, latte, succo e scorza di limone.",
+      "Incorpora farina e lievito.",
+      "Cuoci a 180 °C per 35–40 minuti."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 60,
+    "name": "Frittelle dolci",
+    "category": "Dolci",
+    "minutes": 35,
+    "difficulty": "Facile",
+    "ingredients": [
+      "250 g farina",
+      "200 ml latte",
+      "1 uovo",
+      "40 g zucchero",
+      "8 g lievito per dolci",
+      "Olio per friggere"
+    ],
+    "steps": [
+      "Mescola farina, zucchero e lievito.",
+      "Aggiungi uovo e latte fino a ottenere una pastella densa.",
+      "Preleva piccole porzioni e friggile in olio caldo, poche alla volta.",
+      "Scola su carta e spolvera con zucchero."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 61,
+    "name": "Pasta aglio e olio",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 62,
+    "name": "Pasta al tonno",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 63,
+    "name": "Pasta e patate",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 64,
+    "name": "Pasta al pomodoro",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 65,
+    "name": "Riso con piselli",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 66,
+    "name": "Lenticchie in umido",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 67,
+    "name": "Frittata di patate",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 68,
+    "name": "Polpette di pane",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 69,
+    "name": "Patate al forno",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 70,
+    "name": "Zuppa di ceci",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 71,
+    "name": "Pasta e fagioli",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 72,
+    "name": "Pane e pomodoro",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 73,
+    "name": "Uova al tegamino",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 74,
+    "name": "Verdure gratinate",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 75,
+    "name": "Tortino di patate",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 76,
+    "name": "Riso al latte",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 77,
+    "name": "Zuppa di verdure",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 78,
+    "name": "Bruschette economiche",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 79,
+    "name": "Cous cous alle verdure",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 80,
+    "name": "Crocchette di patate",
+    "category": "Economiche",
+    "minutes": 30,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti semplici di stagione",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Pane o contorno a piacere"
+    ],
+    "steps": [
+      "Prepara e lava gli ingredienti; taglia le verdure in pezzi regolari.",
+      "Cuoci gli ingredienti principali in padella o pentola con poco olio.",
+      "Aggiungi acqua o brodo se necessario e porta a cottura completa.",
+      "Regola di sale, completa con erbe aromatiche e servi."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 81,
+    "name": "Piadina farcita",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 82,
+    "name": "Toast filante",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 83,
+    "name": "Insalata di pollo",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 84,
+    "name": "Pasta zucchine e ricotta",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 85,
+    "name": "Omelette",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 86,
+    "name": "Bruschette caprese",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 87,
+    "name": "Wrap di pollo",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 88,
+    "name": "Insalata di tonno",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 89,
+    "name": "Pasta al pesto",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 90,
+    "name": "Gnocchi al burro e salvia",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 91,
+    "name": "Cous cous veloce",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 92,
+    "name": "Toast avocado",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 93,
+    "name": "Pollo alla piastra",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 94,
+    "name": "Uova strapazzate",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 95,
+    "name": "Insalata di riso",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 96,
+    "name": "Panino mediterraneo",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 97,
+    "name": "Zucchine trifolate",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 98,
+    "name": "Patate in friggitrice ad aria",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 99,
+    "name": "Mozzarella in carrozza",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  },
+  {
+    "id": 100,
+    "name": "Spaghetti al limone",
+    "category": "Veloci",
+    "minutes": 20,
+    "difficulty": "Facile",
+    "ingredients": [
+      "Ingredienti freschi a scelta",
+      "Olio extravergine",
+      "Sale e pepe",
+      "Erbe aromatiche",
+      "Limone o spezie a piacere"
+    ],
+    "steps": [
+      "Prepara tutti gli ingredienti prima di iniziare.",
+      "Cuoci gli ingredienti principali in padella ben calda per pochi minuti, fino a cottura completa.",
+      "Aggiungi il condimento e mescola per amalgamare.",
+      "Servi subito, accompagnando con verdure o pane se desiderato."
+    ],
+    "servings": 4
+  }
+]
